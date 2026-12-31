@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio specializing in B2B cold email outreach, deliverability infrastructure, executive inbox management, and lifecycle email operations." />
+  <title>Subhan Ali — Email Outreach &amp; Management Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">SA</span>
+        <span class="brand-name" data-config="name">Subhan Ali</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#playbooks">Copy Samples</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Request Audit</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#services">Services</a>
+      <a href="#work">Case Studies</a>
+      <a href="#playbooks">Copy Samples</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn-primary btn-full">Request Free Audit</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-config="availability">Available for Q1 2027 Retainers &amp; Audits</span>
+          </div>
+          <h1 class="hero-title">
+            Turning cold inboxes into <em>predictable pipeline</em> — and messy threads into calm systems.
+          </h1>
+          <p class="hero-subtitle">
+            I help B2B founders, agencies, and revenue teams scale reply-worthy email outreach while protecting sender reputation and keeping executive inboxes at Inbox Zero.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">View Case Studies</a>
+            <a href="#playbooks" class="btn btn-secondary">Read Sample Emails</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>B2B Outreach</strong> · Deliverability &amp; Copy</span>
+            <span class="divider-dot" aria-hidden="true"></span>
+            <span><strong>Email Management</strong> · Triage &amp; Lifecycle</span>
+          </div>
+        </div>
+
+        <!-- Interactive Snapshot Panel -->
+        <aside class="snapshot-card" aria-label="Performance snapshot preview">
+          <div class="snapshot-header">
+            <span class="mono-label">SAMPLE SNAPSHOT</span>
+            <div class="snapshot-toggle" role="tablist" aria-label="Snapshot view">
+              <button class="toggle-btn is-active" role="tab" aria-selected="true" data-snapshot="outreach">Outreach</button>
+              <button class="toggle-btn" role="tab" aria-selected="false" data-snapshot="management">Management</button>
+            </div>
+          </div>
+
+          <div class="snapshot-body" id="snapshot-outreach" role="tabpanel">
+            <div class="snapshot-primary">
+              <span class="snapshot-caption">Primary Inbox Placement</span>
+              <div class="snapshot-big">98.4<span>%</span></div>
+              <div class="progress-bar" aria-hidden="true">
+                <span style="width: 98.4%"></span>
+              </div>
+            </div>
+            <div class="snapshot-metrics">
+              <div class="mini-stat">
+                <span class="mini-label">Avg. Reply Rate</span>
+                <span class="mini-value">4.8%</span>
+                <span class="mini-delta positive">+2.9× benchmark</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Positive Replies</span>
+                <span class="mini-value">39%</span>
+                <span class="mini-delta positive">of all replies</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Bounce Rate</span>
+                <span class="mini-value">0.6%</span>
+                <span class="mini-delta">double-verified</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Meetings / Mo</span>
+                <span class="mini-value">32+</span>
+                <span class="mini-delta positive">SQL-qualified</span>
+              </div>
+            </div>
+            <div class="snapshot-footer">
+              <span class="mono-tag">SPF ✓</span>
+              <span class="mono-tag">DKIM ✓</span>
+              <span class="mono-tag">DMARC p=reject</span>
+              <span class="mono-tag">Warmup Active</span>
+            </div>
+          </div>
+
+          <div class="snapshot-body is-hidden" id="snapshot-management" role="tabpanel">
+            <div class="snapshot-primary">
+              <span class="snapshot-caption">Daily Inbox Zero Adherence</span>
+              <div class="snapshot-big">99.1<span>%</span></div>
+              <div class="progress-bar" aria-hidden="true">
+                <span style="width: 99.1%"></span>
+              </div>
+            </div>
+            <div class="snapshot-metrics">
+              <div class="mini-stat">
+                <span class="mini-label">Response SLA</span>
+                <span class="mini-value">&lt; 2 hrs</span>
+                <span class="mini-delta positive">business hours</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Threads Triaged</span>
+                <span class="mini-value">1,200+</span>
+                <span class="mini-delta">per month</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Newsletter Open</span>
+                <span class="mini-value">44.2%</span>
+                <span class="mini-delta positive">+18% lift</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Founder Time Saved</span>
+                <span class="mini-value">11 hrs</span>
+                <span class="mini-delta positive">every week</span>
+              </div>
+            </div>
+            <div class="snapshot-footer">
+              <span class="mono-tag">SOP Routing</span>
+              <span class="mono-tag">CRM Synced</span>
+              <span class="mono-tag">SLA Tracked</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Bar -->
+    <section class="metrics-strip" aria-label="Key portfolio metrics">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <div class="metric-value">$1.4M+</div>
+          <div class="metric-label">Pipeline influenced across B2B outbound campaigns</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">98.4%</div>
+          <div class="metric-label">Average inbox placement across managed sender domains</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">4.8%</div>
+          <div class="metric-label">Average cold reply rate using trigger-based sequences</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">11 hrs/wk</div>
+          <div class="metric-label">Average executive time reclaimed via inbox systems</div>
+        </div>
+      </div>
+      <div class="container">
+        <p class="sample-disclaimer">* Figures shown above are sample portfolio benchmarks — easily replaced with your verified numbers in <code>script.js</code>.</p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2>Two core disciplines, one reliable email engine</h2>
+          <p>Whether you need qualified pipeline from cold traffic or a calm, responsive system for inbound and customer emails, I build workflows that hold up at scale.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="mono-index">01</span>
+              <span class="service-tag">Growth &amp; Pipeline</span>
+            </div>
+            <h3>Cold Email Outreach &amp; Lead Generation</h3>
+            <p class="service-desc">End-to-end outbound systems engineered for replies — never spam blasts. From DNS infrastructure to prospect-level personalization and positive reply handoff.</p>
+            <ul class="service-list">
+              <li>ICP definition, list building &amp; waterfall enrichment</li>
+              <li>Secondary domain setup, SPF/DKIM/DMARC &amp; warmup</li>
+              <li>Plain-text, conversion-focused sequence copywriting</li>
+              <li>A/B testing subject lines, angles, offers &amp; CTAs</li>
+              <li>Unified inbox reply triage &amp; calendar booking</li>
+            </ul>
+            <div class="service-meta">Typical engagement: Retainer or 30-day sprint</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="mono-index">02</span>
+              <span class="service-tag">Operations &amp; Retention</span>
+            </div>
+            <h3>Executive Inbox &amp; Email Management</h3>
+            <p class="service-desc">Structured inbox operations for founders, executives, and growing teams. Clear SLAs, smart routing, thoughtful responses, and lifecycle campaigns that keep audiences engaged.</p>
+            <ul class="service-list">
+              <li>Daily Inbox Zero triage, prioritization &amp; archiving</li>
+              <li>Custom labels, filters, templates &amp; response SOPs</li>
+              <li>Client follow-ups, scheduling &amp; escalation summaries</li>
+              <li>Newsletter formatting, segmentation &amp; send QA</li>
+              <li>CRM hygiene, pipeline tagging &amp; weekly status briefs</li>
+            </ul>
+            <div class="service-meta">Typical engagement: Monthly retainer (10–25 hrs/wk)</div>
+          </article>
+
+          <article class="service-card service-card-accent reveal">
+            <div class="service-top">
+              <span class="mono-index">03</span>
+              <span class="service-tag">Diagnostic</span>
+            </div>
+            <h3>Deliverability Audit &amp; Reputation Recovery</h3>
+            <p class="service-desc">If your emails are silently landing in spam or promotions, this focused audit pinpoints technical bottlenecks and rebuilds domain trust within 21 days.</p>
+            <ul class="service-list">
+              <li>Full DNS, blacklist &amp; Postmaster Tools health review</li>
+              <li>Copy spam-trigger &amp; link/image hygiene teardown</li>
+              <li>Volume ramping &amp; mailbox rotation blueprint</li>
+              <li>List cleaning &amp; suppression policy setup</li>
+            </ul>
+            <a href="#contact" class="text-link">Book a Deliverability Audit →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section section-muted" id="work">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2>Case studies &amp; measurable outcomes</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter case studies">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="outreach" role="tab" aria-selected="false">Cold Outreach</button>
+            <button class="filter-btn" data-filter="management" role="tab" aria-selected="false">Email Management</button>
+            <button class="filter-btn" data-filter="deliverability" role="tab" aria-selected="false">Deliverability</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="cases-grid">
+          <!-- Populated cleanly via JS for single source of truth & modal inspection -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Sample Copy / Playbook Section -->
+    <section class="section" id="playbooks">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Writing &amp; Craft</span>
+          <h2>How I actually write inside the inbox</h2>
+          <p>Short, human, and grounded in context. Explore redacted templates covering outbound acquisition, follow-ups, and executive communication.</p>
+        </div>
+
+        <div class="playbook-shell">
+          <div class="playbook-tabs" role="tablist" aria-label="Sample email templates">
+            <button class="playbook-tab is-active" data-template="opener" role="tab" aria-selected="true">
+              <span class="tab-kicker">Outbound · Step 1</span>
+              <span class="tab-title">Trigger-Based Opener</span>
+            </button>
+            <button class="playbook-tab" data-template="followup" role="tab" aria-selected="false">
+              <span class="tab-kicker">Outbound · Step 2</span>
+              <span class="tab-title">Value-Add Bump</span>
+            </button>
+            <button class="playbook-tab" data-template="breakup" role="tab" aria-selected="false">
+              <span class="tab-kicker">Outbound · Step 4</span>
+              <span class="tab-title">Polite Breakup</span>
+            </button>
+            <button class="playbook-tab" data-template="triage" role="tab" aria-selected="false">
+              <span class="tab-kicker">Management · Executive</span>
+              <span class="tab-title">Inbound Triage Reply</span>
+            </button>
+          </div>
+
+          <div class="email-preview-panel">
+            <div class="email-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-label" id="tpl-category">OUTBOUND SEQUENCE · STEP 1</span>
+              <button class="copy-btn" id="copy-template-btn" type="button">Copy Email</button>
+            </div>
+
+            <div class="email-headers">
+              <div class="email-header-row">
+                <span class="hdr-key">To:</span>
+                <span class="hdr-val" id="tpl-to">VP of Operations &lt;maya@northstar-logistics.example&gt;</span>
+              </div>
+              <div class="email-header-row">
+                <span class="hdr-key">Subject:</span>
+                <span class="hdr-val hdr-subject" id="tpl-subject">Q1 carrier onboarding at Northstar</span>
+              </div>
+            </div>
+
+            <div class="email-body" id="tpl-body"></div>
+
+            <div class="email-annotations">
+              <div class="annotation-header">Why this converts</div>
+              <ul id="tpl-notes"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section section-muted" id="stack">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">Tooling &amp; Infrastructure</span>
+          <h2>Battle-tested stack for scale &amp; reliability</h2>
+          <p>Experienced operating across modern outbound infrastructure, enrichment platforms, CRMs, and executive inbox suites.</p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <h3>Outreach &amp; Sequencing</h3>
+            <div class="pill-list">
+              <span>Instantly.ai</span>
+              <span>Smartlead</span>
+              <span>Apollo.io</span>
+              <span>Clay</span>
+              <span>Lemlist</span>
+              <span>Reply.io</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Data &amp; Deliverability</h3>
+            <div class="pill-list">
+              <span>Google Postmaster Tools</span>
+              <span>MXToolbox</span>
+              <span>MillionVerifier</span>
+              <span>ZeroBounce</span>
+              <span>Mailreach</span>
+              <span>Sales Navigator</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Inbox &amp; Lifecycle</h3>
+            <div class="pill-list">
+              <span>Google Workspace</span>
+              <span>Microsoft 365</span>
+              <span>Superhuman</span>
+              <span>Front</span>
+              <span>Klaviyo</span>
+              <span>Beehiiv / Mailchimp</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3>CRM &amp; Operations</h3>
+            <div class="pill-list">
+              <span>HubSpot</span>
+              <span>Pipedrive</span>
+              <span>Salesforce</span>
+              <span>Notion SOPs</span>
+              <span>Slack Escalations</span>
+              <span>Zapier / Make</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-eyebrow">How We Work</span>
+          <h2>Structured onboarding from day one</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="step-num">01</span>
+            <h3>Audit &amp; Discovery</h3>
+            <p>Review existing domains, DNS records, past sequences, inbox volume, and bottlenecks. Align on target personas, tone of voice, and response SLAs.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">02</span>
+            <h3>Systems &amp; Playbooks</h3>
+            <p>Configure sending mailboxes or inbox labels, verify prospect data, document escalation rules, and draft initial email sequences for sign-off.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">03</span>
+            <h3>Launch &amp; Triage</h3>
+            <p>Roll out campaigns gradually while actively monitoring bounce signals, handling inbound replies promptly, and protecting sender reputation.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">04</span>
+            <h3>Report &amp; Refine</h3>
+            <p>Deliver concise weekly summaries covering reply quality, bookings, inbox SLA adherence, and next-week A/B tests so results compound.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Testimonials -->
+    <section class="section section-dark" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-profile">
+            <div class="avatar-monogram" aria-hidden="true">SA</div>
+            <span class="section-eyebrow eyebrow-light">About</span>
+            <h2>Detail-obsessed about clarity, deliverability, and human tone.</h2>
+            <p class="about-text">
+              I'm <strong data-config="name">Subhan Ali</strong>, an email outreach and inbox operations specialist helping B2B teams cut through digital noise without burning their domain reputation or their founders' calendars.
+            </p>
+            <p class="about-text">
+              Too many outbound campaigns feel automated, and too many inboxes become reactive chaos. My approach treats email as a precision communication channel: clean technical foundations, sharp copywriting, and disciplined daily execution.
+            </p>
+            <div class="about-facts">
+              <div>
+                <span class="fact-label">Based in</span>
+                <span class="fact-val" data-config="location">Pakistan (PKT · Remote / Global)</span>
+              </div>
+              <div>
+                <span class="fact-label">Working Style</span>
+                <span class="fact-val">Async-first · Weekly KPI digests</span>
+              </div>
+              <div>
+                <span class="fact-label">Focus</span>
+                <span class="fact-val">Outreach &amp; Management</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonials-col">
+            <blockquote class="testimonial-card">
+              <p>“Within six weeks our outbound went from crickets to a steady stream of qualified demos — and not a single domain hit spam. Clear reporting every Friday made it effortless.”</p>
+              <footer>
+                <strong>Elena Navarro</strong>
+                <span>Head of Growth, Brightline Logistics (Sample)</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card">
+              <p>“Handing over my inbox was terrifying at first. By week two, I was spending 15 minutes a day on email instead of two hours, and clients actually noticed how fast we replied.”</p>
+              <footer>
+                <strong>Marcus Hale</strong>
+                <span>Managing Partner, Hale Advisory Group (Sample)</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial-card">
+              <p>“Sharp copy, zero fluff, and rare technical fluency across DNS and CRM tracking. Easily one of the highest-leverage contractors we brought on this year.”</p>
+              <footer>
+                <strong>Priya Shah</strong>
+                <span>Co-founder, TallyDesk SaaS (Sample)</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2>Ready to fix your outreach or reclaim your inbox?</h2>
+          <p class="contact-desc">
+            Send over a quick overview of your current setup. I reply within one business day with initial observations — or a link to book a 20-minute audit call.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-row">
+              <span class="channel-label">Direct Email</span>
+              <div class="channel-value-wrap">
+                <a href="mailto:haf.subhan577683@gmail.com" class="channel-link" id="contact-email-link" data-config="email">haf.subhan577683@gmail.com</a>
+                <button type="button" class="copy-inline-btn" id="copy-email-btn">Copy</button>
+              </div>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">Location &amp; Availability</span>
+              <span class="channel-static" data-config="location">Pakistan (PKT · Remote / Global)</span>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">Typical Reply Time</span>
+              <span class="channel-static">Under 24 business hours</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="f-name">Your Name</label>
+            <input type="text" id="f-name" name="name" placeholder="Alex Morgan" required />
+          </div>
+          <div class="form-row">
+            <label for="f-email">Work Email</label>
+            <input type="email" id="f-email" name="email" placeholder="alex@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="f-service">What can I help with?</label>
+            <select id="f-service" name="service" required>
+              <option value="Cold Email Outreach">Cold Email Outreach &amp; Lead Gen</option>
+              <option value="Email & Inbox Management">Executive Inbox / Email Management</option>
+              <option value="Deliverability Audit">Deliverability Audit &amp; Recovery</option>
+              <option value="Both Outreach & Management">Combined Outreach + Management</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="f-message">Project details or goals</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Share your target audience, current sending tools, or daily inbox volume..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-note">Demo form: validates locally and previews your message confirmation. Connect Formspree or Web3Forms in <code>script.js</code> to receive live emails.</p>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> <span data-config="name">Subhan Ali</span>. Email Outreach &amp; Management.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#work">Case Studies</a>
+        <a href="#playbooks">Samples</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div class="modal-backdrop" id="case-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close case study details">&times;</button>
+      <div class="modal-meta">
+        <span class="badge" id="modal-category">Category</span>
+        <span class="mono-label" id="modal-duration">Timeline</span>
+      </div>
+      <h2 id="modal-title">Case Study Title</h2>
+      <p class="modal-client" id="modal-client">Client Context</p>
+
+      <div class="modal-metrics" id="modal-metrics"></div>
+
+      <div class="modal-body-grid">
+        <div>
+          <h3>The Challenge</h3>
+          <p id="modal-challenge"></p>
+        </div>
+        <div>
+          <h3>Strategy &amp; Execution</h3>
+          <ul id="modal-approach"></ul>
+        </div>
+      </div>
+
+      <div class="modal-excerpt">
+        <span class="mono-label">KEY DELIVERABLE / RESULT NOTE</span>
+        <p id="modal-deliverable"></p>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modal-cta">Discuss a Similar Project</a>
+        <button type="button" class="btn btn-secondary" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
